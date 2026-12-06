@@ -10,7 +10,7 @@ const DEVICES = [
     category: 'smartphones',
     spec: 'Sky Silver · 256 GB · B2B Supply & Intake',
     grades: ['Flawless', 'Minor', 'Major'],
-    image: 'assets/images/cat-smartphones.png',
+    image: 'cat-smartphones.png',
     highlights: [
       '50+ point hardware & display diagnostics completed',
       'Clean provenance & IMEI verification',
@@ -24,7 +24,7 @@ const DEVICES = [
     category: 'laptops',
     spec: '16 GB Unified · 512 GB SSD · Enterprise Grade',
     grades: ['Flawless', 'Minor', 'Major'],
-    image: 'assets/images/cat-laptops.png',
+    image: 'cat-laptops.png',
     highlights: [
       'Keyboard, trackpad, ports & thermal check passed',
       'SSD health & battery cycle count documented',
@@ -38,7 +38,7 @@ const DEVICES = [
     category: 'tablets',
     spec: '256 GB · Wi-Fi / 5G · Retail & Enterprise Lots',
     grades: ['Flawless', 'Minor'],
-    image: 'assets/images/cat-tablets.png',
+    image: 'cat-tablets.png',
     highlights: [
       'Display uniformity & port connectivity verified',
       'Ideal for corporate deployments and trade desks',
@@ -52,7 +52,7 @@ const DEVICES = [
     category: 'smartphones',
     spec: '256 GB · Foldable AMOLED · Trade Ready',
     grades: ['Flawless', 'Minor'],
-    image: 'assets/images/prod-galaxy.jpg',
+    image: 'prod-galaxy.jpg',
     highlights: [
       'Foldable hinge smoothness & dual display verified',
       'Available for bulk dealer orders & trade intake',
@@ -66,7 +66,7 @@ const DEVICES = [
     category: 'smartphones',
     spec: 'Dual-Display Architecture · Unlocked',
     grades: ['Flawless', 'Minor'],
-    image: 'assets/images/cat-smartphones.png',
+    image: 'cat-smartphones.png',
     highlights: [
       'Dual-display calibration & sensors verified',
       'Clean provenance & commercial documentation',
@@ -80,7 +80,7 @@ const DEVICES = [
     category: 'audio',
     spec: 'Active Noise Canceling · MagSafe Case',
     grades: ['Flawless', 'Minor'],
-    image: 'assets/images/cat-audio.png',
+    image: 'cat-audio.png',
     highlights: [
       'Acoustic balance & charging case verified',
       'Sanitized & inspected for commercial distribution',
@@ -94,7 +94,7 @@ const DEVICES = [
     category: 'wearables',
     spec: 'Starlight Case · Sport Band · GPS + Cellular',
     grades: ['Flawless', 'Minor', 'Major'],
-    image: 'assets/images/cat-smartwatches.png',
+    image: 'cat-smartwatches.png',
     highlights: [
       'Sensors, GPS & Digital Crown responsiveness tested',
       'Available for wholesale & partner trade orders',
@@ -108,7 +108,7 @@ const DEVICES = [
     category: 'gaming',
     spec: '825 GB / 1 TB SSD · DualSense Controller',
     grades: ['Flawless', 'Minor'],
-    image: 'assets/images/cat-gaming.jpg',
+    image: 'cat-gaming.jpg',
     highlights: [
       '4K HDMI output, thermal fan & SSD speed verified',
       'DualSense haptics & triggers tested',
@@ -122,7 +122,7 @@ const DEVICES = [
     category: 'electronics',
     spec: '4K Display & Connected Home Lots',
     grades: ['Flawless', 'Minor'],
-    image: 'assets/images/cat-electronics.png',
+    image: 'cat-electronics.png',
     highlights: [
       'Panel, connectivity, power & firmware verified',
       'Curated consumer electronics lots for trade',
@@ -136,7 +136,7 @@ const DEVICES = [
     category: 'fitness',
     spec: 'Sport Loop · Heart Rate · Activity Tracking',
     grades: ['Flawless', 'Minor'],
-    image: 'assets/images/cat-fitness.png',
+    image: 'cat-fitness.png',
     highlights: [
       'Optical HR sensor & strap integrity tested',
       'Sanitized bands & charging pins verified',
@@ -150,7 +150,7 @@ const DEVICES = [
     category: 'accessories',
     spec: 'Compact Magnetic Power · Tested Output',
     grades: ['Flawless'],
-    image: 'assets/images/cat-accessories.png',
+    image: 'cat-accessories.png',
     highlights: [
       'Voltage stability & fast-charge output tested',
       'Bulk packaging available for trade partners',
